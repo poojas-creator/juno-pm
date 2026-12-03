@@ -6,11 +6,14 @@
 
 _The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
 
+https://claude.ai/artifact/Qb2UohZceg6V6RKgcraX4M
+
 _____
 
 ## What it demonstrates
 
 _The one flow this prototype proves._
+
 
 _____
 
